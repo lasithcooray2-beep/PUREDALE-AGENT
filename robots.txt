@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /app.html
+Sitemap: https://puredale-local-system-linked.web.app/sitemap.xml
